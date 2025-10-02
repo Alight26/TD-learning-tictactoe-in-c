@@ -12,7 +12,10 @@ extern char board[];
 
 
 
+
 int main() {
+    // ignore this for now working on reinforcement learning part 
+    /*
     display_table(board);
     while (true) {
         player1(board);
@@ -33,6 +36,10 @@ int main() {
     }
     
     
-
+*/
+    while (true) {
+        int index = board_encoding(board);
+        value_array[index];
+    }
     return 0;
 }

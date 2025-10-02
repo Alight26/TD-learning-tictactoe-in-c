@@ -9,7 +9,7 @@
 #include "game.h"
 
 char board[] = {'-', '-', '-', '-', '-', '-', '-', '-', '-'};
-
+// Board and state stuff 
 void display_table(char board[]){
     for (int i = 0; i < 9; i++){
         if (i % 3 != 0){
@@ -22,6 +22,37 @@ void display_table(char board[]){
     }
     printf("\n");
 }
+
+// Integer encoding 
+int board_encoding(char board[]) {
+    int index = 0;
+    char encoding_board[9];
+    char *enc_p = encoding_board;
+    char *p = board;
+    char *ogptr = board;
+    for (int i = 0; i < 9; i++, p++) {
+
+        if (*p == '-') {
+            encoding_board[i] = 0;
+
+        } else if (*p == 'X') {
+            encoding_board[i] = 1;
+        } else {
+            encoding_board[i] = 2;
+        }
+        
+    }
+
+
+    // encoding the board into an index which will go to the value array
+    
+    for (int i = 0; i < 9; i++) {
+        index = index + (encoding_board[i] * pow(3, i));
+    }
+    return index;
+} 
+// Value array 
+double value_array[19683];
 
 
 // player 1 
@@ -129,3 +160,8 @@ bool check_win(char board[]){
 
 
 
+void current_player(board){
+    for (int i = 0; i > 9; i++) {
+        
+    }
+}
