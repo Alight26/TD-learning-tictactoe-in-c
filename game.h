@@ -1,5 +1,6 @@
 #ifndef GAME_H
 #define GAME_H
+float alpha;
 
 void display_table(char board[]);
 void player1(char board[]);
@@ -11,5 +12,6 @@ bool check_win(char board[]);
 int board_encoding(char board[]);
 
 // Value function 
-void value_function(char board[]);
+float value_function(char board[]);
+double value_array[19683];
 #endif

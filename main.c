@@ -37,9 +37,27 @@ int main() {
     
     
 */
+
     while (true) {
-        int index = board_encoding(board);
-        value_array[index];
+        // Encode the current state of the board 
+        int current_state = board_encoding(board);
+
+        // Get the current value for the board state 
+        float old_value = value_array[current_state];
+
+        player1(board);
+        display_table(board);
+
+        // Encode next board state after player1 move 
+
+        int next_state = board_encoding(board);
+        float next_value = value_array[next_state];
+
+        // Update value function using temporal difference 
+        value_array[current_state] = old_value + alpha * (next_value - old_value)
+
+
+
     }
     return 0;
 }

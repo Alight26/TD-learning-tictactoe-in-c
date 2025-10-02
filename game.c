@@ -8,6 +8,9 @@
 #include <stdbool.h>
 #include "game.h"
 
+
+float alpha = 0.3;
+
 char board[] = {'-', '-', '-', '-', '-', '-', '-', '-', '-'};
 // Board and state stuff 
 void display_table(char board[]){
@@ -53,6 +56,14 @@ int board_encoding(char board[]) {
 } 
 // Value array 
 double value_array[19683];
+
+
+float value_function(old_value, a) {
+    float new_value;
+
+    new_value = old_value + a * ()
+
+}
 
 
 // player 1 
